@@ -1,0 +1,24 @@
+{
+  "name": "Sincerity Hub",
+  "version": 1,
+  "games": [
+    {
+      "name": "Murder Mystery 2",
+      "universes": [66654135],
+      "places": [142823291],
+      "module": "games/mm2.luau"
+    },
+    {
+      "name": "Dandy's World",
+      "universes": [5569032992],
+      "places": [16116270224],
+      "module": "games/dandys.luau"
+    },
+    {
+      "name": "RoChess",
+      "universes": [10773907070, 10768845402],
+      "places": [130878180532794, 139717576471404],
+      "module": "games/rochess.luau"
+    }
+  ]
+}
